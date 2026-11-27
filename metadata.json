@@ -1,0 +1,6 @@
+{
+  "name": "سامانه جامع مطالعات توجیهی کامفار کشاورزی",
+  "description": "سیستم پیشرفته مدل‌سازی مالی و طرح توجیهی کشاورزی (فرمت کامفار - وزارت جهاد کشاورزی با ۲۰ صفحه یکپارچه)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
